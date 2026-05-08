@@ -1,0 +1,203 @@
+Starting >>> helmet_detection_cpp
+--- stderr: helmet_detection_cpp
+/usr/include/opencv4/opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper"
+  class AffineWarper : public PlaneWarper
+        ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/usr/include/opencv4/opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper"
+  class AffineWarper : public PlaneWarper
+        ^
+
+/usr/include/opencv4/opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher"
+  class BestOf2NearestMatcher : public FeaturesMatcher
+        ^
+
+/usr/include/opencv4/opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher"
+  class AffineBestOf2NearestMatcher : public BestOf2NearestMatcher
+        ^
+
+/usr/include/opencv4/opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender"
+  class FeatherBlender : public Blender
+        ^
+
+/usr/include/opencv4/opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender"
+  class MultiBandBlender : public Blender
+        ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: unrecognized token
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: expected an expression
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: unrecognized token
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                      ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: expected an expression
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                      ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: unrecognized token
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: unrecognized token
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                             ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: unrecognized token
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                 ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: unrecognized token
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                             ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: unrecognized token
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                                  ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(122): error: expected a ";"
+              do { \n cudaError_t err = cudaMalloc(&d_src, src_size); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 122 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                                     ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: unrecognized token
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: expected an expression
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: unrecognized token
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                         ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: expected an expression
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                         ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: unrecognized token
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                      ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: unrecognized token
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: unrecognized token
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                                                    ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: unrecognized token
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                                                                ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: unrecognized token
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                                                                     ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(125): error: expected a ";"
+              do { \n cudaError_t err = cudaMemcpy(d_src, h_src.data, src_size, cudaMemcpyHostToDevice); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 125 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                                                                        ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: unrecognized token
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: expected an expression
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: unrecognized token
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                 ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: expected an expression
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                 ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: unrecognized token
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                              ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: unrecognized token
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                        ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: unrecognized token
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                            ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: unrecognized token
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                        ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: unrecognized token
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                             ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(139): error: expected a ";"
+              do { \n cudaError_t err = cudaDeviceSynchronize(); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 139 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                                ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: unrecognized token
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: expected an expression
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                   ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: unrecognized token
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                                                         ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: expected an expression
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                                                         ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: unrecognized token
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                      ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: unrecognized token
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: unrecognized token
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                    ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: unrecognized token
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: unrecognized token
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                     ^
+
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu(142): error: expected a ";"
+              do { \n cudaError_t err = cudaFree(d_src); \n if (err != cudaSuccess) { \n std::cerr << "CUDA Error: " << cudaGetErrorString(err) \n << " at " << "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu" << ":" << 142 << std::endl; \n exit(1); \n } \n } while(0);
+                                                                                                                                                                                                                                                                                        ^
+
+40 errors detected in the compilation of "/home/chery/yuan_ws/src/helmet_detection_cpp/src/keep_ratio_resize.cu".
+CMake Error at keep_ratio_resize_lib_generated_keep_ratio_resize.cu.o.Release.cmake:280 (message):
+  Error generating file
+  /home/chery/yuan_ws/build/helmet_detection_cpp/CMakeFiles/keep_ratio_resize_lib.dir/src/./keep_ratio_resize_lib_generated_keep_ratio_resize.cu.o
+
+
+gmake[2]: *** [CMakeFiles/keep_ratio_resize_lib.dir/build.make:544: CMakeFiles/keep_ratio_resize_lib.dir/src/keep_ratio_resize_lib_generated_keep_ratio_resize.cu.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:138: CMakeFiles/keep_ratio_resize_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
+---
+Failed   <<< helmet_detection_cpp [5.56s, exited with code 2]
+
+Summary: 0 packages finished [5.83s]
+  1 package failed: helmet_detection_cpp
+  1 package had stderr output: helmet_detection_cpp

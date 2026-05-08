@@ -1,0 +1,17 @@
+build/
+install/
+log/
+
+*.onnx
+*.trt
+*.engine
+*.pt
+
+weights/
+models/
+
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/

@@ -1,0 +1,224 @@
+Starting >>> helmet_detection_cpp
+--- stderr: helmet_detection_cpp
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/iou_utils.cpp: In static member function ‘static std::vector<helmet_detection::Box> helmet_detection::IoUUtils::nms(const std::vector<helmet_detection::Box>&, float)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/iou_utils.cpp:45:10: error: ‘iota’ is not a member of ‘std’
+   45 |     std::iota(indices.begin(), indices.end(), 0);
+      |          ^~~~
+gmake[2]: *** [CMakeFiles/helmet_detection_node.dir/build.make:76: CMakeFiles/helmet_detection_node.dir/src/iou_utils.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from /home/chery/yuan_ws/src/helmet_detection_cpp/src/tracker.cpp:1:
+/home/chery/yuan_ws/src/helmet_detection_cpp/include/tracker.hpp:19:17: error: field ‘face_name’ has incomplete type ‘std::string’ {aka ‘std::__cxx11::basic_string<char>’}
+   19 |     std::string face_name;
+      |                 ^~~~~~~~~
+In file included from /usr/include/c++/11/iosfwd:39,
+                 from /usr/include/c++/11/bits/shared_ptr.h:52,
+                 from /usr/include/c++/11/memory:77,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/tracker.hpp:6,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/tracker.cpp:1:
+/usr/include/c++/11/bits/stringfwd.h:74:11: note: declaration of ‘std::string’ {aka ‘class std::__cxx11::basic_string<char>’}
+   74 |     class basic_string;
+      |           ^~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/tracker.cpp: In member function ‘std::vector<std::pair<int, int> > helmet_detection::Tracker::associateDetectionsToTracks(const std::vector<helmet_detection::Box>&)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/tracker.cpp:59:10: error: ‘iota’ is not a member of ‘std’
+   59 |     std::iota(det_indices.begin(), det_indices.end(), 0);
+      |          ^~~~
+gmake[2]: *** [CMakeFiles/helmet_detection_node.dir/build.make:90: CMakeFiles/helmet_detection_node.dir/src/tracker.cpp.o] Error 1
+In file included from /home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:1:
+/home/chery/yuan_ws/src/helmet_detection_cpp/include/face_infer.hpp:66:5: error: ‘Logger’ does not name a type
+   66 |     Logger logger_;
+      |     ^~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp: In member function ‘bool helmet_detection::TensorRTInferencer::loadEngine(const string&)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:61:44: warning: ‘int32_t nvinfer1::ICudaEngine::getBindingIndex(const char*) const’ is deprecated [-Wdeprecated-declarations]
+   61 |     input_index_ = engine_->getBindingIndex("images");
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/trt_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1592:28: note: declared here
+ 1592 |     TRT_DEPRECATED int32_t getBindingIndex(char const* name) const noexcept
+      |                            ^~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:62:45: warning: ‘int32_t nvinfer1::ICudaEngine::getBindingIndex(const char*) const’ is deprecated [-Wdeprecated-declarations]
+   62 |     output_index_ = engine_->getBindingIndex("output");
+      |                     ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/trt_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1592:28: note: declared here
+ 1592 |     TRT_DEPRECATED int32_t getBindingIndex(char const* name) const noexcept
+      |                            ^~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp: In member function ‘bool helmet_detection::TensorRTInferencer::allocateBuffers()’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:98:62: warning: ‘nvinfer1::Dims nvinfer1::ICudaEngine::getBindingDimensions(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+   98 |     nvinfer1::Dims input_dims = engine_->getBindingDimensions(input_index_);
+      |                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/trt_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1657:25: note: declared here
+ 1657 |     TRT_DEPRECATED Dims getBindingDimensions(int32_t bindingIndex) const noexcept
+      |                         ^~~~~~~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:99:63: warning: ‘nvinfer1::Dims nvinfer1::ICudaEngine::getBindingDimensions(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+   99 |     nvinfer1::Dims output_dims = engine_->getBindingDimensions(output_index_);
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/trt_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1657:25: note: declared here
+ 1657 |     TRT_DEPRECATED Dims getBindingDimensions(int32_t bindingIndex) const noexcept
+      |                         ^~~~~~~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:8:6: error: ‘Logger’ has not been declared
+    8 | void Logger::log(Severity severity, const char* msg) noexcept {
+      |      ^~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:8:6: error: variable or field ‘log’ declared void
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:8:18: error: ‘Severity’ was not declared in this scope
+    8 | void Logger::log(Severity severity, const char* msg) noexcept {
+      |                  ^~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:8:37: error: expected primary-expression before ‘const’
+    8 | void Logger::log(Severity severity, const char* msg) noexcept {
+      |                                     ^~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp: In member function ‘bool helmet_detection::TensorRTInferencer::infer()’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:174:24: warning: ‘bool nvinfer1::IExecutionContext::enqueueV2(void* const*, cudaStream_t, CUevent_st**)’ is deprecated [-Wdeprecated-declarations]
+  174 |     context_->enqueueV2(buffers_, stream_, nullptr);
+      |     ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/trt_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:3106:25: note: declared here
+ 3106 |     TRT_DEPRECATED bool enqueueV2(void* const* bindings, cudaStream_t stream, cudaEvent_t* inputConsumed) noexcept
+      |                         ^~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp: In member function ‘void helmet_detection::TensorRTInferencer::getInputDims(int&, int&) const’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:240:60: warning: ‘nvinfer1::Dims nvinfer1::ICudaEngine::getBindingDimensions(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+  240 |         nvinfer1::Dims dims = engine_->getBindingDimensions(input_index_);
+      |                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/trt_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/trt_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1657:25: note: declared here
+ 1657 |     TRT_DEPRECATED Dims getBindingDimensions(int32_t bindingIndex) const noexcept
+      |                         ^~~~~~~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp: In member function ‘bool helmet_detection::FaceInferencer::loadEngine(const string&)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:41:49: error: ‘logger_’ was not declared in this scope
+   41 |     runtime_.reset(nvinfer1::createInferRuntime(logger_));
+      |                                                 ^~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:50:45: warning: ‘int32_t nvinfer1::ICudaEngine::getBindingIndex(const char*) const’ is deprecated [-Wdeprecated-declarations]
+   50 |     int input_idx = engine_->getBindingIndex("input");
+      |                     ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/face_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1592:28: note: declared here
+ 1592 |     TRT_DEPRECATED int32_t getBindingIndex(char const* name) const noexcept
+      |                            ^~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:51:46: warning: ‘int32_t nvinfer1::ICudaEngine::getBindingIndex(const char*) const’ is deprecated [-Wdeprecated-declarations]
+   51 |     int output_idx = engine_->getBindingIndex("output");
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/face_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1592:28: note: declared here
+ 1592 |     TRT_DEPRECATED int32_t getBindingIndex(char const* name) const noexcept
+      |                            ^~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:53:62: warning: ‘nvinfer1::Dims nvinfer1::ICudaEngine::getBindingDimensions(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+   53 |     nvinfer1::Dims input_dims = engine_->getBindingDimensions(input_idx);
+      |                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/face_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1657:25: note: declared here
+ 1657 |     TRT_DEPRECATED Dims getBindingDimensions(int32_t bindingIndex) const noexcept
+      |                         ^~~~~~~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:54:63: warning: ‘nvinfer1::Dims nvinfer1::ICudaEngine::getBindingDimensions(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+   54 |     nvinfer1::Dims output_dims = engine_->getBindingDimensions(output_idx);
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/face_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1657:25: note: declared here
+ 1657 |     TRT_DEPRECATED Dims getBindingDimensions(int32_t bindingIndex) const noexcept
+      |                         ^~~~~~~~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp: In member function ‘bool helmet_detection::FaceInferencer::infer(float*, float*)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:158:24: warning: ‘bool nvinfer1::IExecutionContext::enqueueV2(void* const*, cudaStream_t, CUevent_st**)’ is deprecated [-Wdeprecated-declarations]
+  158 |     context_->enqueueV2(buffers_, stream_, nullptr);
+      |     ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/face_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:3106:25: note: declared here
+ 3106 |     TRT_DEPRECATED bool enqueueV2(void* const* bindings, cudaStream_t stream, cudaEvent_t* inputConsumed) noexcept
+      |                         ^~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:155:35: warning: unused parameter ‘gpu_input’ [-Wunused-parameter]
+  155 | bool FaceInferencer::infer(float* gpu_input, float* gpu_output) {
+      |                            ~~~~~~~^~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:155:53: warning: unused parameter ‘gpu_output’ [-Wunused-parameter]
+  155 | bool FaceInferencer::infer(float* gpu_input, float* gpu_output) {
+      |                                              ~~~~~~~^~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp: In member function ‘std::vector<float> helmet_detection::FaceInferencer::extractFeatures(const cv::Mat&)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:178:63: warning: ‘nvinfer1::Dims nvinfer1::ICudaEngine::getBindingDimensions(int32_t) const’ is deprecated [-Wdeprecated-declarations]
+  178 |     nvinfer1::Dims output_dims = engine_->getBindingDimensions(1);
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+In file included from /usr/include/aarch64-linux-gnu/NvInfer.h:17,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/face_infer.hpp:7,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/face_infer.cpp:1:
+/usr/include/aarch64-linux-gnu/NvInferRuntime.h:1657:25: note: declared here
+ 1657 |     TRT_DEPRECATED Dims getBindingDimensions(int32_t bindingIndex) const noexcept
+      |                         ^~~~~~~~~~~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/helmet_detection_node.dir/build.make:118: CMakeFiles/helmet_detection_node.dir/src/face_infer.cpp.o] Error 1
+In file included from /home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:1:
+/home/chery/yuan_ws/src/helmet_detection_cpp/include/helmet_detection_node.hpp:25:65: error: ‘Message’ is not a member of ‘rclcpp::Publisher<sensor_msgs::msg::Image_<std::allocator<void> > >’
+   25 |     std::shared_ptr<rclcpp::Publisher<sensor_msgs::msg::Image>::Message> image_msg;
+      |                                                                 ^~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/include/helmet_detection_node.hpp:25:72: error: template argument 1 is invalid
+   25 |     std::shared_ptr<rclcpp::Publisher<sensor_msgs::msg::Image>::Message> image_msg;
+      |                                                                        ^
+/home/chery/yuan_ws/src/helmet_detection_cpp/include/helmet_detection_node.hpp:56:16: error: ‘CvBridge’ in namespace ‘cv_bridge’ does not name a type
+   56 |     cv_bridge::CvBridge cv_bridge_;
+      |                ^~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp: In member function ‘bool helmet_detection::HelmetDetectionNode::initialize()’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:42:41: error: invalid use of incomplete type ‘std::ifstream’ {aka ‘class std::basic_ifstream<char>’}
+   42 |     if (std::ifstream(helmet_engine_path).good()) {
+      |                                         ^
+In file included from /usr/include/c++/11/bits/shared_ptr.h:52,
+                 from /usr/include/c++/11/memory:77,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/include/helmet_detection_node.hpp:4,
+                 from /home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:1:
+/usr/include/c++/11/iosfwd:116:11: note: declaration of ‘std::ifstream’ {aka ‘class std::basic_ifstream<char>’}
+  116 |     class basic_ifstream;
+      |           ^~~~~~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp: In member function ‘void helmet_detection::HelmetDetectionNode::imageCallback(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:124:22: error: ‘cv_bridge_’ was not declared in this scope; did you mean ‘cv_bridge’?
+  124 |         task.image = cv_bridge_->imgmsgToCvCopy(msg, "bgr8")->image;
+      |                      ^~~~~~~~~~
+      |                      cv_bridge
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:126:26: error: cannot convert ‘const SharedPtr’ {aka ‘const std::shared_ptr<sensor_msgs::msg::Image_<std::allocator<void> > >’} to ‘int’ in assignment
+  126 |         task.image_msg = msg;
+      |                          ^~~
+      |                          |
+      |                          const SharedPtr {aka const std::shared_ptr<sensor_msgs::msg::Image_<std::allocator<void> > >}
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp: In member function ‘void helmet_detection::HelmetDetectionNode::processFrame(const helmet_detection::InferenceTask&)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:264:30: error: ‘cv_bridge_’ was not declared in this scope; did you mean ‘cv_bridge’?
+  264 |             auto image_msg = cv_bridge_->cv2ToImgMsg(annotated_image, "bgr8");
+      |                              ^~~~~~~~~~
+      |                              cv_bridge
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:265:47: error: base operand of ‘->’ is not a pointer
+  265 |             image_msg->header = task.image_msg->header;
+      |                                               ^~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp: In member function ‘void helmet_detection::HelmetDetectionNode::detectFacesOnViolations(const cv::Mat&, const std::vector<helmet_detection::Box>&)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:306:66: warning: unused parameter ‘image’ [-Wunused-parameter]
+  306 | void HelmetDetectionNode::detectFacesOnViolations(const cv::Mat& image,
+      |                                                   ~~~~~~~~~~~~~~~^~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:307:76: warning: unused parameter ‘violations’ [-Wunused-parameter]
+  307 |                                                    const std::vector<Box>& violations) {
+      |                                                    ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp: In member function ‘cv::Mat helmet_detection::HelmetDetectionNode::drawResults(const cv::Mat&, const std::vector<helmet_detection::Box>&, const std::vector<helmet_detection::Track>&, const std::vector<helmet_detection::FaceResult>&)’:
+/home/chery/yuan_ws/src/helmet_detection_cpp/src/helmet_detection_node.cpp:315:74: warning: unused parameter ‘faces’ [-Wunused-parameter]
+  315 |                                           const std::vector<FaceResult>& faces) {
+      |                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+gmake[2]: *** [CMakeFiles/helmet_detection_node.dir/build.make:132: CMakeFiles/helmet_detection_node.dir/src/helmet_detection_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/helmet_detection_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
+---
+Failed   <<< helmet_detection_cpp [14.6s, exited with code 2]
+
+Summary: 0 packages finished [14.8s]
+  1 package failed: helmet_detection_cpp
+  1 package had stderr output: helmet_detection_cpp
